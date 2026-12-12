@@ -1,5 +1,5 @@
 import React from 'react';
-import { Volume2, VolumeX, Music, RotateCcw, Pause, Play, HelpCircle, Download } from 'lucide-react';
+import { Volume2, VolumeX, Music, RotateCcw, Pause, Play, HelpCircle } from 'lucide-react';
 
 interface GameHUDProps {
   score: number;
@@ -41,7 +41,7 @@ export const GameHUD: React.FC<GameHUDProps> = ({
         {/* Left: Classic Stats */}
         <div className="flex items-center gap-4 sm:gap-6 flex-wrap">
           <div>
-            <div className="text-[11px] text-neutral-400 font-bold uppercase tracking-wider">MARIO</div>
+            <div className="text-[11px] text-neutral-400 font-bold uppercase tracking-wider">PIP</div>
             <div className="font-extrabold text-amber-400 tracking-wider text-base sm:text-lg">{formattedScore}</div>
           </div>
 
@@ -119,16 +119,6 @@ export const GameHUD: React.FC<GameHUDProps> = ({
           >
             <RotateCcw className="w-4 h-4" />
           </button>
-
-          <a
-            href="/mario.html"
-            download="mario.html"
-            title="下載單檔 mario.html (Download Single-File HTML)"
-            className="p-2 rounded-lg bg-neutral-800 text-amber-300 border border-neutral-700 hover:bg-neutral-700 transition-colors flex items-center gap-1 text-xs font-mono"
-          >
-            <Download className="w-4 h-4" />
-            <span className="hidden md:inline">.HTML</span>
-          </a>
 
           <button
             type="button"

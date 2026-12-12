@@ -165,7 +165,7 @@ class SoundFX {
     if (!this.ctx) return;
 
     try {
-      const notes = [330, 392, 659, 523, 587, 784];
+      const notes = [349, 440, 523, 698, 587, 880];
       notes.forEach((freq, idx) => {
         if (!this.ctx) return;
         const now = this.ctx.currentTime + idx * 0.04;
@@ -194,7 +194,7 @@ class SoundFX {
     if (!this.ctx) return;
 
     try {
-      const notes = [330, 392, 493, 587, 659, 783, 880, 987];
+      const notes = [294, 370, 440, 523, 587, 740, 880, 1047];
       notes.forEach((freq, idx) => {
         if (!this.ctx) return;
         const now = this.ctx.currentTime + idx * 0.04;
@@ -250,15 +250,12 @@ class SoundFX {
 
     try {
       const notes = [
-        { f: 523.25, d: 0.16 }, // C5
-        { f: 392.0, d: 0.16 },  // G4
+        { f: 440.0, d: 0.2 },   // A4
+        { f: 415.3, d: 0.2 },   // Ab4
+        { f: 392.0, d: 0.2 },   // G4
+        { f: 349.23, d: 0.3 },  // F4
         { f: 329.63, d: 0.2 },  // E4
-        { f: 440.0, d: 0.16 },  // A4
-        { f: 493.88, d: 0.16 }, // B4
-        { f: 440.0, d: 0.16 },  // A4
-        { f: 415.3, d: 0.16 },  // Ab4
-        { f: 466.16, d: 0.16 }, // Bb4
-        { f: 392.0, d: 0.4 }    // G4
+        { f: 293.66, d: 0.5 }   // D4
       ];
 
       let t = this.ctx.currentTime + 0.05;
@@ -291,12 +288,12 @@ class SoundFX {
 
     try {
       const notes = [
-        { f: 392.0, d: 0.12 }, // G4
+        { f: 587.33, d: 0.12 }, // D5
         { f: 523.25, d: 0.12 }, // C5
-        { f: 659.25, d: 0.12 }, // E5
-        { f: 783.99, d: 0.12 }, // G5
-        { f: 1046.5, d: 0.2 }, // C6
-        { f: 1318.5, d: 0.35 } // E6
+        { f: 587.33, d: 0.12 }, // D5
+        { f: 698.46, d: 0.18 }, // F5
+        { f: 880.0, d: 0.18 },  // A5
+        { f: 1174.66, d: 0.4 }  // D6
       ];
 
       let t = this.ctx.currentTime + 0.05;
@@ -337,12 +334,12 @@ class SoundFX {
     if (this.isMuted || !this.bgmEnabled) return;
     this.initContext();
 
-    // Classic catchy 8-bit riff progression
+    // Original "Sprout Meadow" 8-bit loop (written for this game)
     const melody = [
-      659.25, 659.25, 0, 659.25, 0, 523.25, 659.25, 0,
-      783.99, 0, 0, 0, 392.0, 0, 0, 0,
-      523.25, 0, 0, 392.0, 0, 0, 329.63, 0,
-      0, 440.0, 0, 493.88, 0, 466.16, 440.0, 0
+      392.0, 0, 440.0, 493.88, 0, 587.33, 0, 493.88,
+      440.0, 0, 392.0, 0, 329.63, 0, 392.0, 0,
+      440.0, 0, 493.88, 523.25, 0, 659.25, 0, 587.33,
+      523.25, 493.88, 440.0, 0, 392.0, 0, 0, 0
     ];
 
     this.bgmStep = 0;

@@ -12,7 +12,7 @@ export interface Player {
   isGrounded: boolean;
   score: number;
   lives: number;
-  isSuper: boolean; // Mushroom power-up
+  isSuper: boolean; // Sun Berry power-up
   isInvulnerable: boolean;
   invulnerableTimer: number;
   facing: 'left' | 'right';

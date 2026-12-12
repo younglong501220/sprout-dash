@@ -58,9 +58,9 @@ export const OverlayModal: React.FC<OverlayModalProps> = ({
                   </kbd>
                 </li>
                 <li className="flex items-center justify-between">
-                  <span>蹲下 / 鑽入水管：</span>
+                  <span>蹲下 / 鑽入樹洞：</span>
                   <kbd className="px-2 py-0.5 bg-neutral-800 rounded border border-neutral-700 font-mono text-emerald-400">
-                    ↓ / S 或 水管鍵
+                    ↓ / S 或 樹洞鍵
                   </kbd>
                 </li>
                 <li className="flex items-center justify-between">
@@ -83,10 +83,10 @@ export const OverlayModal: React.FC<OverlayModalProps> = ({
               <ul className="space-y-1 text-xs text-neutral-400 list-disc list-inside">
                 <li>踩踏敵人頭部可消滅小怪獲得 100 分。</li>
                 <li>側面撞到怪物或掉入深坑會失去 1 條生命。</li>
-                <li>頂擊【?】磚塊可獲取金幣或超級蘑菇！</li>
-                <li>🍄 吃到蘑菇變身為超級瑪利歐（體型變大、抵禦 1 次傷害）。</li>
-                <li>🟢 站在有箭頭標示的水管上按【↓】，可鑽進地下隱藏金幣密室！</li>
-                <li>抵達終點拉下旗桿即可通關！</li>
+                <li>頂擊【符文水晶磚】可獲取金幣或陽光莓！</li>
+                <li>🌞 吃到陽光莓變成陽光芽芽（體型變大、抵禦 1 次傷害）。</li>
+                <li>🌳 站在有箭頭標示的樹洞上按【↓】，可鑽進地下隱藏金幣密室！</li>
+                <li>抵達終點敲響鐘塔即可通關！</li>
               </ul>
             </div>
           </div>
@@ -139,7 +139,7 @@ export const OverlayModal: React.FC<OverlayModalProps> = ({
           </div>
 
           <h2 className="text-3xl font-extrabold font-mono text-red-500 mb-1 tracking-wider">GAME OVER</h2>
-          <p className="text-sm text-neutral-400 mb-5 font-mono">很可惜，瑪利歐耗盡了所有生命！</p>
+          <p className="text-sm text-neutral-400 mb-5 font-mono">很可惜，芽芽耗盡了所有生命！</p>
 
           <div className="bg-neutral-900 border border-neutral-800 rounded-xl p-3.5 mb-6 text-left font-mono space-y-1.5 text-sm">
             <div className="flex justify-between text-neutral-300">

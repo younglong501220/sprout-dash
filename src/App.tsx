@@ -26,7 +26,7 @@ export default function App() {
   // High score in local storage
   const [highScore, setHighScore] = useState<number>(() => {
     try {
-      return parseInt(localStorage.getItem('mini_mario_high_score') || '0', 10);
+      return parseInt(localStorage.getItem('sprout_dash_high_score') || '0', 10);
     } catch {
       return 0;
     }
@@ -408,7 +408,7 @@ export default function App() {
     setHighScore((prev) => {
       if (newScore > prev) {
         try {
-          localStorage.setItem('mini_mario_high_score', newScore.toString());
+          localStorage.setItem('sprout_dash_high_score', newScore.toString());
         } catch {}
         return newScore;
       }
@@ -463,7 +463,7 @@ export default function App() {
         }
       }
 
-      // Pipe Entry Check (Press Down while standing on warp pipe)
+      // Warp hole check (press Down while standing on a marked stump)
       if (keys.down && !stateRef.current.warp && player.isGrounded) {
         if (stateRef.current.zone === 'overworld') {
           const warpPipe = platforms.find(
@@ -665,7 +665,7 @@ export default function App() {
             player.y -= 14;
             player.score += 200;
             audio.playPowerupCollect();
-            addScoreParticle('SUPER!', player.x + player.w / 2, player.y - 15, '#ff4444');
+            addScoreParticle('SUN UP!', player.x + player.w / 2, player.y - 15, '#ff4444');
             setScore(player.score);
             updateHighScore(player.score);
           }
@@ -688,7 +688,7 @@ export default function App() {
         }
       }
 
-      // 9. Goomba Enemies Patrol & Collision
+      // 9. Thorn beetle patrol & collision
       enemies.forEach((enemy) => {
         if (enemy.squished) {
           enemy.squishTimer += dt;
@@ -727,7 +727,7 @@ export default function App() {
           } else if (!player.isInvulnerable) {
             // Side / bottom collision
             if (player.isSuper) {
-              // Shrink from Super Mario to Normal Mario
+              // Shrink from sun form back to normal
               player.isSuper = false;
               player.h = 38;
               player.isInvulnerable = true;
@@ -791,7 +791,7 @@ export default function App() {
         }
       }
 
-      // 12. Camera Follows Mario
+      // 12. Camera follows the player
       if (stateRef.current.zone === 'underground') {
         stateRef.current.cameraX = 0;
       } else {

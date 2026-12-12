@@ -38,10 +38,10 @@ export const TouchControls: React.FC<TouchControlsProps> = ({ onControlChange })
           onMouseUp={handleTouch('down', false)}
           onMouseLeave={handleTouch('down', false)}
           className="w-13 h-13 rounded-xl bg-neutral-800 active:bg-emerald-800 border-2 border-emerald-600/70 flex flex-col items-center justify-center text-emerald-400 shadow-lg active:scale-95 transition-transform"
-          title="按下鑽入水管"
+          title="按下鑽入樹洞"
         >
           <ArrowDown className="w-5 h-5" />
-          <span className="text-[8px] font-mono leading-none">水管</span>
+          <span className="text-[8px] font-mono leading-none">樹洞</span>
         </button>
 
         <button
