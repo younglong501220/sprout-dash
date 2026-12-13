@@ -36,7 +36,7 @@ export const GameHUD: React.FC<GameHUDProps> = ({
   const formattedCoins = coins.toString().padStart(2, '0');
 
   return (
-    <div className="w-full bg-neutral-900 border-b border-neutral-800 text-white font-mono px-3 py-2 select-none shadow-md">
+    <div data-lf="keep" className="w-full bg-neutral-900 border-b border-neutral-800 text-white font-mono px-3 py-2 select-none shadow-md">
       <div className="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-2 text-sm md:text-base">
         {/* Left: Classic Stats */}
         <div className="flex items-center gap-4 sm:gap-6 flex-wrap">

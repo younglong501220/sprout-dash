@@ -886,7 +886,7 @@ export default function App() {
 
       {/* Main Game Stage Container */}
       <div className="w-full flex-1 flex flex-col items-center justify-center p-2 sm:p-4 max-w-5xl">
-        <div className="relative w-full max-w-[840px] aspect-[2/1] bg-neutral-900 rounded-xl overflow-hidden shadow-2xl border-4 border-neutral-800 flex items-center justify-center">
+        <div data-lf="frame" className="relative w-full max-w-[840px] aspect-[2/1] bg-neutral-900 rounded-xl overflow-hidden shadow-2xl border-4 border-neutral-800 flex items-center justify-center">
           <canvas
             ref={canvasRef}
             width={CANVAS_WIDTH}
@@ -909,7 +909,7 @@ export default function App() {
         </div>
 
         {/* Keyboard instructions badge for desktop */}
-        <div className="mt-3 hidden sm:flex items-center justify-center gap-6 text-xs text-neutral-400 font-mono bg-neutral-900/60 px-4 py-1.5 rounded-full border border-neutral-800">
+        <div data-lf="hide" className="mt-3 hidden sm:flex items-center justify-center gap-6 text-xs text-neutral-400 font-mono bg-neutral-900/60 px-4 py-1.5 rounded-full border border-neutral-800">
           <span>【← / → 或 A / D】移動</span>
           <span>•</span>
           <span>【空白鍵 / ↑ 或 W】跳躍</span>

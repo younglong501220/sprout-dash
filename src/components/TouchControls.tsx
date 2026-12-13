@@ -13,7 +13,7 @@ export const TouchControls: React.FC<TouchControlsProps> = ({ onControlChange })
   };
 
   return (
-    <div className="w-full flex items-center justify-between px-3 py-2 select-none touch-none bg-neutral-900/80 border-t border-neutral-800 backdrop-blur-sm sm:hidden">
+    <div data-lf="controls" className="w-full flex items-center justify-between px-3 py-2 select-none touch-none bg-neutral-900/80 border-t border-neutral-800 backdrop-blur-sm sm:hidden">
       {/* D-Pad Left / Down / Right */}
       <div className="flex items-center gap-2">
         <button
