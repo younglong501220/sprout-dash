@@ -1,6 +1,0 @@
-{
-  "name": "芽芽跳跳冒險 SPROUT DASH",
-  "description": "原創 2D 橫向卷軸平台遊戲：操作小芽芽跳躍、踩扁刺甲蟲、收集金幣、鑽進樹洞密室，敲響終點鐘塔。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
